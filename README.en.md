@@ -1,3 +1,5 @@
+![Fiction Editing by REDKEDS — How to kill a detective story by deleting two words](https://github.com/user-attachments/assets/3724b331-a34d-49ee-9e10-f117cdfc7efb)
+
 # Fiction Editing · REDKEDS
 
 [Русская версия](README.md) · English and Russian fiction · 1.0.0-beta.4
