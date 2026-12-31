@@ -6,7 +6,8 @@
     "intent": "",
     "scope": "",
     "protect": [],
-    "feedback_language": ""
+    "feedback_language": "",
+    "promise": ""
   },
   "style_sheet": {
     "variety": "",
@@ -40,6 +41,14 @@
     "spoilers": [],
     "unread": [],
     "open_questions": [],
-    "next_step": ""
-  }
+    "next_step": "",
+    "completed": [],
+    "read": [],
+    "outstanding_checks": []
+  },
+  "characters": [],
+  "connections": [],
+  "factual_checks": [],
+  "issues": [],
+  "resolution": []
 }
