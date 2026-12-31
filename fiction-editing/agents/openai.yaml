@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fiction Editing · REDKEDS"
+  short_description: "English and Russian fiction editing · Проза и детективы"
+  default_prompt: "Use $fiction-editing to review this excerpt. Preserve its voice and explain consequential edits in the language of my request."
+policy:
+  allow_implicit_invocation: true

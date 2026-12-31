@@ -1,39 +1,22 @@
-# English manuscript review
+# The editorial route · 00–17
 
-Use only the requested passes. Mark incomplete work explicitly. Keep the original reading log intact even after learning the ending.
+Advance when the current operation has evidence of completion or an explicit unfinished status. Continue independent checks. Passes 06–10 examine particular aspects of the book and may send you back to structure or chronology. Resolve substantive questions before final proofreading. Use the [method](method-en.md) for record formats and retests.
 
-## Editorial passes
-
-00. Inventory the version, missing pages, scene breaks, OCR damage and spoiler material. Keep an untouched source.
-01. Record the author's aim, genre promise, audience, edit level and protected choices.
-02. Read in sequence before consulting a synopsis where possible. Record questions and suspicions at the point they arise. Disclose prior spoilers.
-03. Separate four accounts: events in story time, order of disclosure, each character's beliefs and what the reader can infer.
-04. Locate the first point of confusion. Distinguish contradictions, purposeful gaps, taste and facts needing outside verification.
-05. Trace scene order, subplots, transitions, setups, payoffs and the cost of moving a reveal.
-06. Test each crucial choice against motive, knowledge, opportunity, relationships and consequences.
-07. Check who perceives and narrates, when they speak and how they could know each detail.
-08. Identify what each scene changes. Test the work done by silence, dialogue, setting and description before cutting.
-09. Track dates, journeys, objects, injuries and world rules across scenes.
-10. Test the central genre promise. For mysteries use the checks below. For other fiction follow the dominant emotional, thematic or dramatic question.
-11. Make structural changes in a working copy. Keep alternatives affecting plot or viewpoint visible to the author.
-12. Apply the [English line-editing guide](english.md) in context. Record exceptions for individual speakers.
-13. Read across joins and recheck character arcs, motifs, pacing and information flow.
-14. Separate artistic decisions for the author from factual questions for specialists. Record accepted, rejected and pending changes.
-15. Compare the meaning, voice, timing, clues and reader access before and after consequential edits.
-16. Proofread the latest version. Check typography, dialogue, chapter headings, letters and accidental spoilers in front matter or blurbs. State if typeset pages were unavailable.
-17. Deliver the agreed files, open questions, coverage by version and next step. Do not claim a finished book after a sample edit.
-
-## Crime, mystery and suspense
-
-D00. Identify the promise. Test fair clues in a puzzle, detection in an inverted mystery, escalating risk in suspense, justified uncertainty in an open ending and consistent limits in speculative fiction.
-D01. Reconstruct the underlying events separately from their investigation. Mark assumptions.
-D02. Test access, travel times and alibis using ranges. “Around eight” does not establish an exact minute.
-D03. Separate motive, opportunity, means, ability and proof. A missing alibi does not establish guilt.
-D04. Trace each clue from origin through discovery, disclosure, interpretation and payoff. Count independent sources.
-D05. For each inference identify who knew what, when, how and with what confidence. Preserve deliberate lies as speech acts.
-D06. List viable theories, supporting and conflicting evidence, and the observation that distinguishes them.
-D07. Check the factual basis for each red herring and how its misreading can be corrected.
-D08. Stop before the reveal. Test which conclusions are available. Work backwards from the solution to every necessary premise. Flag any decisive property introduced only at the end.
-D09. Compare expected suspicion and surprise with the first-read log. Label predictions as such.
-D10. After edits recheck articles, negation, tense, modality, names, testimony and access. If the culprit or mechanism changes, rerun D01–D09.
-D11. Report coverage, remaining uncertainties and deliberate openings. Keep spoilers separate. Omit the solution entirely when the author requests a spoiler-free report.
+- **00 Materials.** Inventory the version and its parts. Keep the original and make a working copy with passage IDs. Flag duplicates, gaps, OCR errors and damage. Distinguish transcription faults from authorial choices. Separate manuscript, notes, synopsis and variants. Preserve emphasis, embedded letters and scene breaks. Mark spoiler files. Never reconstruct damaged text by guesswork.
+- **01 Intention and scope.** Complete the brief. Choose assessment, proposals, edits in a copy or authorised rewriting. Hold back spoiler material where possible. Identify the intended reader explicitly rather than assuming a generic reader.
+- **02 First reading.** Proceed in order. Record comprehension, impressions, suspicions, questions and strengths by location. Freeze each entry before moving on. If the ending is known, label the reading accordingly. Never backfill an innocent first impression.
+- **03 Story and presentation.** Construct the four accounts. Separate world chronology, including offstage action, from narrative order. Trace goal, attempt, action and result. Identify the source and reliability conditions of each claim. State each scene's function or pose a question about it. Nonlinear order may be deliberate.
+- **04 Diagnosis.** Identify successful choices and underlying causes of difficulty. Distinguish confirmed inconsistency, reader risk, author question and aesthetic alternative. Test whether genre, technique or incomplete reading explains the apparent problem. Translate judgements such as “boring” or “flat” into observable features. Mark predictions as such.
+- **05 Structure.** Check the opening, strands, transitions, flashbacks, setup and consequences of turns, climax and ending. Find duplicate functions, abandoned threads and unfulfilled promises. Before moving a scene test knowledge, motivation, emotional sequence and rhythm.
+- **06 Characters and relationships.** For each consequential act identify desire, motive, available knowledge, opportunity, obstacle and effect. Compare stated traits with behaviour. Include supporting characters. Record deliberate opacity. Allow for intentional errors, lies, self-deception and impulse.
+- **07 Narration and information.** Track speaker, perceiver, knowledge, transitions, distance, time of telling and interior speech. Trace the acquisition of important information. Distinguish a leak from omniscience, a viewpoint shift or unreliable narration. Judge withholding against the chosen form.
+- **08 Scene, dialogue and description.** Ask what changes in action, relationships, world, imagery or expectation. Examine entrance, development, exit and the balance of scene and summary. Check distinctive voices, intentions, subtext and knowledge. For description consider angle, space, selection and the purpose of details. Check delayed functions before cutting.
+- **09 World and continuity.** Verify ages, dates, seasons, distances, routes, injuries, clothes, objects, technology and world rules. Separate a character's misconception from convention or error. For plot-critical real procedures consult sources specific to the time and place. If uncertain, ask a specialist or mark the check open. For invented rules test consistency and preparation.
+- **10 Genre.** For a mystery read [D00–D11](detective-en.md). Otherwise test the main promise identified in the brief, whether relationships, consciousness, adventure or atmosphere. Check how strands interact in hybrids. A crime alone does not impose a fair-play puzzle.
+- **11 Substantive edits.** Make moves, cuts, clarifications and additions in the working copy. Update the four accounts for each altered event, motive or detail. Repair transitions. Take disputed choices and their consequences to the author. Changing culprit or solution triggers the entire mystery module.
+- **12 Line editing.** Use the guide for the manuscript's language. Check meaning, collocation, syntax, pronouns, punctuation, rhythm, imagery, clichés, duplication and tautology against voice and context. Preserve purposeful departures and registers. In testimony check changes in certainty or clue visibility. Replacing “seemed” with “was” can turn an impression into evidence.
+- **13 Unity.** Read across joins for time, objects, psychology and speech. Check arcs, motifs, setups and payoffs, title, opening and ending, names, forms of address, factual details and rules. Record intentionally unresolved connections. Leave working subtext implicit.
+- **14 Decisions.** Group issues by impact. Present the source, problem, alternative and consequences. Send a narrow factual question to a specialist and the artistic choice to the author. Record accepted, rejected and pending decisions by version. Author approval cannot establish an external fact.
+- **15 Integrity.** For each change compare event, actor, motive, emotion, voice, viewpoint, time, negation, certainty, subtext and reveal position. Check local and distant dependencies. Identify self-review separately from independent review.
+- **16 Proof and production.** Check spelling, punctuation, paired marks, direct speech, letters, emphasis and breaks. Compare final layout with the latest text. Inspect blurb, contents, cast list and captions for spoilers. Without proofs, report text status and leave layout review open.
+- **17 Handoff.** Align clean copy, marked copy, report, brief, registers, decisions, coverage, open questions and limitations to one version ID. Supply a spoiler-free report and, when needed and permitted, a separate restricted solution report. Reserve publication readiness for completed checks.
