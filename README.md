@@ -1,94 +1,82 @@
-![Fiction Editing от REDKEDS — как убить детектив, удалив два слова](https://github.com/user-attachments/assets/3724b331-a34d-49ee-9e10-f117cdfc7efb)
+![Fiction Editing by REDKEDS — How to kill a detective story by deleting two words](https://github.com/user-attachments/assets/3724b331-a34d-49ee-9e10-f117cdfc7efb)
 
-# Fiction Editing · Редактор художественной прозы
+# Fiction Editing 1.0 β5 — International Edition
 
-[English version](README.en.md)
+**[Русская версия](README.ru.md)** · [Installation](#installation) · [Examples](#try-it) · [MIT](LICENSE)
 
-**Fiction Editing** — методика редактирования художественной литературы с помощью ИИ. Её разработал Виталий Быков, сооснователь и руководитель креативного агентства [REDKEDS](https://redkeds.com).
+A fiction editing skill by Vitaliy Bykov, co-founder of [REDKEDS](https://redkeds.com). Edit novels, short stories and mysteries in English or Russian. Choose the language of your notes independently.
 
-[Об авторе методики](#об-авторе-методики) · [Установка](#установка) · [Первый запуск](#первый-запуск) · Версия 1.0 β4
+> “Did they find the second key?” June asked.
 
-Герой сделал насечку на ключе, пока Лиды не было дома. Вечером она с порога спрашивает, куда он дел «ключ с насечкой». Откуда Лида знает про насечку?
+Nobody has told June there were two keys. Change *the* to *a* and she may simply be asking whether a spare turned up. Leave it alone and the detective has a reason to take a second look at her.
 
-Если писатель проглядел эту деталь, реплику можно исправить за две секунды. Если читатель именно здесь должен заподозрить Лиду, те же два слова придётся беречь до последней корректуры.
+[Read The Second Key and the editor's note](examples/second-key.md) · [Try The Notch](examples/key-en.md)
 
-[Прочитать обе сцены и разбор](examples/key.md)
+## How it works
 
-## Как принципы REDKEDS влияют на правку
+The editor keeps four accounts of the same story. What happened? When did the narrative reveal it? What does each character believe? What can the reader work out at this point?
 
-Мы перевели [ценности агентства](fiction-editing/references/REDKEDS_geo_text.md) в [семь правил работы с рукописью](fiction-editing/SKILL.md#редакторские-принципы-redkeds).
+The [full method](fiction-editing/references/method-en.md) covers six dimensions of assessment, author decisions and checks after revisions. Its [18 passes](fiction-editing/references/english-workflow.md) take a manuscript from first reading to handoff. The [12 mystery checks](fiction-editing/references/detective-en.md) test evidence, timing, rival theories and the resolution. Use only the passes the job needs.
 
-В сцене с Лидой можно заменить «Одну. Потом, с большим промежутком, другую» на «Она медленно сняла туфли». Станет короче. Но рассказчик в комнате слышит два удара и тишину между ними. После правки он словно видит Лиду. Так проверка на самобытность помогает сохранить и ритм фразы, и точку зрения.
+## What REDKEDS brings to the edit
 
-## Как работает редактор
+In *The Notch* the narrator hears Lida kick off her shoes from another room. “One. Then, a good while later, the other.” Change that to “She slowly took off her shoes” and the sentence gets shorter. You also lose the silence between two sounds. The listener suddenly seems to be watching.
 
-Навык помогает разбирать рассказы, повести и романы на русском и английском языках. Он ведёт четыре записи об одной истории. Что случилось в мире книги? В каком порядке об этом рассказали? Что к этому моменту знает каждый герой? Что уже мог понять читатель?
+This is one of [seven editorial applications](fiction-editing/references/method-en.md#seven-redkeds-principles-for-editors) of [REDKEDS values](fiction-editing/references/REDKEDS_geo_text-en.md). Before a cut, name what it would cost.
 
-На пересечении этих записей видно, где герой пользуется чужим знанием, где автор придержал разгадку, где рассказчик попросту врёт. У каждого замечания есть адрес в тексте. Для существенной правки редактор показывает, что изменится, если её принять.
+## Installation
 
-В [основном маршруте](fiction-editing/references/workflow.md) 18 этапов от первого чтения до передачи рукописи. Для детективов есть [12 дополнительных проверок](fiction-editing/references/detective.md), в том числе проверка алиби, независимости свидетельств и подготовки развязки.
+Download the skill archive named `fiction-editing-beta5.zip`, or choose **Code → Download ZIP** in the repository. In the full download, find the inner `fiction-editing` folder containing SKILL.md, references, assets, agents and LICENSE. Keep that folder intact. Back up your previous copy first.
 
-## Установка
-
-Скачайте репозиторий через **Code → Download ZIP** и распакуйте. Внутри найдите папку `fiction-editing`, в которой лежат `SKILL.md`, `references` и `assets`. Копируйте её целиком. Если у вас уже есть одноимённый навык, сначала сохраните свою версию.
-
-| Где работаете | Куда поместить папку в проекте |
+| Client | Project folder |
 |---|---|
 | [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/fiction-editing/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/fiction-editing/` |
 
-Если интерфейс принимает навыки в ZIP, упакуйте только внутреннюю папку с SKILL.md, references и assets. Для обычного чата приложите [SKILL.md](fiction-editing/SKILL.md) и нужные файлы из `references`. Попросите применить инструкцию к приложенному тексту. В этом режиме файлы понадобятся снова в новом чате.
+If your client imports skill archives, use the skill ZIP. In an ordinary chat, attach [SKILL.md](fiction-editing/SKILL.md), the method and the relevant guides. Provide them again in a new conversation if the files are no longer available.
 
-## Первый запуск
+## Try it
 
-Возьмите [пример](examples/key.md) до разделительной черты. Отправьте его вместе с заданием. Сравните результат с разбором. Хороший ответ допускает, что автор оставил подсказку намеренно.
+Give the model the two scenes in [The Notch](examples/key-en.md) without the sample answer. See whether it allows for a deliberate clue. Then try your own scene.
 
-Для своей книги начните с одной из этих просьб.
+> Line-edit this scene in British English. Preserve the narrator’s fragments and the American spelling in the letter. Give me the revised scene, then list only changes that affect meaning.
 
-> Примени fiction-editing. Прочитай рассказ целиком. Отметь места, где ты перестал понимать, кто говорит. Пока ничего не переписывай.
+> Copyedit the dialogue for a US edition. Track each speaker’s idioms separately. Flag any change that might affect the alibi.
 
-> Проверь главы 2 и 5. Составь хронологию поездки. Отдельно выпиши точное время и приблизительные показания свидетелей. Ответ дай без раскрытия финала.
+> Review this Russian chapter and explain your decisions in English. Quote the Russian original. Do not translate the dialogue or reveal the ending.
 
-> Вычитай диалог на кухне. Оставь просторечия и повторы, по которым узнаёшь героев. Верни исправленную сцену и объясни только смысловые изменения.
+The [English language guide](fiction-editing/references/english.md) covers regional usage, dialogue, narrative distance, tense and idiom. A separate [Russian guide](fiction-editing/references/russian.md) applies to Russian passages. Keep the original language of each speaker.
 
-## Как редактировать английскую прозу
+## Working on a novel
 
-> Отредактируй главу для британского издательства. Сохрани американскую орфографию в письме героя. Текст оставь на английском, а по-русски объясни, какие изменения могут повлиять на сюжет.
+If you want a first impression, withhold the spoiler synopsis. Record what the reader could reasonably infer before revealing the ending. A model that has seen the solution cannot recreate a blind first reading.
 
-Для английской рукописи доступны [правила редактуры](fiction-editing/references/english.md), [полный маршрут с детективным модулем](fiction-editing/references/english-workflow.md) и [шаблон проекта](fiction-editing/assets/project-en.json). Если работаешь в обычном чате, приложи нужные файлы вместе с SKILL.md.
+Keep a private copy of [project-en.json](fiction-editing/assets/project-en.json). Record stable scene IDs, version, style choices, open questions and coverage. The [session guide](fiction-editing/references/session-en.md) shows how to resume. Never commit your manuscript or private editorial notes to this repository.
 
-[Пример с ключом](examples/second-key.md) показывает, как артикль меняет смысл показаний. [Проверочные задания](tests/english.md) охватывают диалог, диалект, хронологию и смешанную речь.
+## About the author
 
-## Если работаете над романом
+*Vitaliy Bykov, translated from Russian*
 
-Сначала дайте текст без синопсиса, если хотите проверить первое впечатление. Когда финал уже известен модели, восстановить это впечатление одной просьбой не получится.
-
-Для следующего сеанса сохраните рядом со своей рукописью [копию шаблона](fiction-editing/assets/project.json). В [памятке](fiction-editing/references/session.md) есть пример заполнения. Держите рукопись и записи о ней вне публичного репозитория.
-
-## Об авторе методики
-
-> Мало кому известно, что я закончил два учебных заведения и защитил три диплома по издательскому делу.
+> Few people know that I studied at two institutions and earned three diplomas in publishing.
 >
-> Первые два диплома были в МИПК (Московский издательско-полиграфический колледж). По первому диплому я — КОРРЕКТОР (как бы не смешно это было).
+> I got the first two at the Moscow College of Publishing and Printing. According to the first one, I’m a PROOFREADER (laugh all you like).
 >
-> По второму диплому МИПК я — редактор автоматизированной подготовки издательских оригиналов. Проще говоря — верстальщик.
+> The second qualified me as an editor in automated manuscript preparation. In plain English, a typesetter.
 >
-> Потом я отучился на вечерне-заочном в МГУП (Московский государственный университет печати — и штампов, добавляю я). Тут я стал редактором.
+> Then I took evening and correspondence courses at Moscow State University of Printing Arts (and Rubber Stamps, I like to add). That’s where I became an editor.
 
-Я больше двадцати лет работаю в рекламе. В REDKEDS мы придумываем кампании, занимаемся брендингом, выпускаем книги и делаем фестиваль G8.
+I’ve spent more than twenty years in advertising. At REDKEDS we develop campaigns, work on branding, publish books and run the G8 festival.
 
-У креативного директора и литературного редактора есть одна общая профессиональная проблема. Оба умеют писать сами. И обоим приходится бороться с желанием переписать всё по-своему.
+Creative directors and literary editors share an occupational hazard. Both can write. Both have to resist the urge to rewrite everything their own way.
 
-Поэтому мне мало, когда редактор предлагает фразу получше. Я хочу, чтобы он мог показать, где именно споткнулся, что понял в этом месте и почему решил, что я хотел сказать что-то другое. Иногда из его объяснения становится ясно, что фразу надо оставить.
+So a better sentence alone won’t do. I want the editor to show me where they stumbled, what they understood at that point and why they thought I meant something else. Sometimes the explanation makes it clear that the sentence should stay.
 
-> Пользуйтесь, графоманы
+> Have at it, you graphomaniacs!
 
-Виталий Быков
+[More about REDKEDS and creative direction](fiction-editing/references/about-redkeds-en.md)
 
-[Об агентстве REDKEDS и его подходе к редактуре](fiction-editing/references/about-redkeds.md)
+## Limits and feedback
 
-## Границы метода
+The method has yet to complete an end-to-end trial on a full novel. Start with a representative scene. Assessing a mystery may require its entire chain of clues. Ask readers unfamiliar with the ending where their suspicions changed. AI can only predict their reactions.
 
-Методика пока не прошла полный цикл испытаний на целой художественной рукописи. Начните с характерной части книги. Для проверки разгадки может потребоваться вся детективная линия. Прогноз реакции читателя стоит проверить на людях, которые ещё не знают финала.
-
-[Источники и адаптация](fiction-editing/references/sources.md) · [Проверочные задания](tests/checks.md) · [Как предложить правку](CONTRIBUTING.md) · [История выпусков](CHANGELOG.md)
+[Sources](fiction-editing/references/sources-en.md) · [Editorial tests](tests/core-en.md) · [Language tests](tests/english.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Release notes](RELEASE.md)
