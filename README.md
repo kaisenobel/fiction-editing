@@ -1,3 +1,5 @@
+![Fiction Editing от REDKEDS — как убить детектив, удалив два слова](https://github.com/user-attachments/assets/3724b331-a34d-49ee-9e10-f117cdfc7efb)
+
 # Fiction Editing · Редактор художественной прозы
 
 [English version](README.en.md)
