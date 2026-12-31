@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+.env*
+/private/
+/manuscripts/
+/projects/
+*.docx
+*.odt
+*.zip
