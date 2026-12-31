@@ -34,9 +34,23 @@ For a novel, save a private copy of [project-en.json](fiction-editing/assets/pro
 
 ## About the author
 
+*Vitaliy Bykov, translated from Russian*
+
+> Few people know that I studied at two institutions and earned three diplomas in publishing.
+>
+> I got the first two at the Moscow College of Publishing and Printing. According to the first one, I’m a PROOFREADER (laugh all you like).
+>
+> The second qualified me as an editor in automated manuscript preparation. In plain English, a typesetter.
+>
+> Then I took evening and correspondence courses at Moscow State University of Printing Arts (and Rubber Stamps, I like to add). That’s where I became an editor.
+
 Vitaliy Bykov, co-founder of [REDKEDS](https://redkeds.com), developed the method. His work as a creative director informs a question at the heart of every edit. What would we lose by making this sentence easier to read?
 
 The skill adapts seven REDKEDS principles to fiction. A reader should still be able to hear the difference between two characters after a copyedit. The editor should be able to explain why an unusual sentence deserves to stay.
+
+> Have at it, you graphomaniacs!
+>
+> — Vitaliy Bykov, translated from Russian
 
 ## Limits and feedback
 
