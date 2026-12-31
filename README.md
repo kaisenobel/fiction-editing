@@ -35,7 +35,7 @@
 | [Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/fiction-editing/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/fiction-editing/` |
 
-Если ваш интерфейс принимает ZIP с навыком, используйте архив `fiction-editing-REDKEDS-beta4.zip` из выпуска. Для обычного чата приложите [SKILL.md](fiction-editing/SKILL.md) и нужные файлы из `references`. Попросите применить инструкцию к приложенному тексту. В этом режиме файлы понадобятся снова в новом чате.
+Если интерфейс принимает навыки в ZIP, упакуйте только внутреннюю папку с SKILL.md, references и assets. Для обычного чата приложите [SKILL.md](fiction-editing/SKILL.md) и нужные файлы из `references`. Попросите применить инструкцию к приложенному тексту. В этом режиме файлы понадобятся снова в новом чате.
 
 ## Первый запуск
 
