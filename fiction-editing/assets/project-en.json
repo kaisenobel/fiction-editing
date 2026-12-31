@@ -1,0 +1,45 @@
+{
+  "version": "",
+  "brief": {
+    "title": "",
+    "genre": "",
+    "intent": "",
+    "scope": "",
+    "protect": [],
+    "feedback_language": ""
+  },
+  "style_sheet": {
+    "variety": "",
+    "house_style": "",
+    "spelling": "",
+    "dialogue": "",
+    "nested_quotes": "",
+    "commas": "",
+    "dashes": "",
+    "ellipses": "",
+    "dates": "",
+    "units": "",
+    "numbers": "",
+    "thoughts": ""
+  },
+  "voice_exceptions": [],
+  "first_read": [],
+  "scenes": [],
+  "events": [],
+  "disclosures": [],
+  "character_knowledge": [],
+  "reader_access": [],
+  "clues": [],
+  "alibis": [],
+  "theories": [],
+  "red_herrings": [],
+  "edits": [],
+  "decisions": [],
+  "coverage": [],
+  "session": {
+    "spoilers": [],
+    "unread": [],
+    "open_questions": [],
+    "next_step": ""
+  }
+}
