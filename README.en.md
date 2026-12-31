@@ -16,7 +16,7 @@ Choose a proofread, copyedit, line edit or structural review. The [English guide
 
 ## Installation
 
-Download the release asset `fiction-editing-REDKEDS-beta4.zip`. If your client accepts skill archives, import the ZIP. For a project installation, extract it and copy the complete inner folder to `.agents/skills/fiction-editing/` for Codex or `.claude/skills/fiction-editing/` for Claude Code. Back up any existing copy first.
+Choose **Code → Download ZIP** on the repository home page and extract the archive. If your client accepts skill archives, zip only the inner fiction-editing folder containing SKILL.md, references and assets. For a project installation, copy the complete inner folder to `.agents/skills/fiction-editing/` for Codex or `.claude/skills/fiction-editing/` for Claude Code. Back up any existing copy first.
 
 If you downloaded the whole repository, locate the inner folder containing SKILL.md, references and assets. In an ordinary chat, attach SKILL.md and the relevant English guides and ask the model to apply them. Include the guides again in a fresh conversation if they are no longer available.
 
